@@ -1,0 +1,115 @@
+{
+  "note": "Bundled sample for offline runs. deadline_hours is relative to --now so the ranking stays meaningful whenever it is replayed; the live API uses an absolute deadline field instead.",
+  "items": [
+    {
+      "id": "token-radar-01",
+      "status": "open",
+      "title": "Token Radar: find the mispriced token",
+      "url": "/bounty/token-radar-01",
+      "potUsd": "1325.00",
+      "paidPlaces": 10,
+      "submissionCount": 94166,
+      "entryFeeUsd": null,
+      "deadline_hours": 8
+    },
+    {
+      "id": "u-bryanphan-fastest-csv-key-value-aggregator",
+      "status": "open",
+      "title": "Fastest CSV key/value aggregator in Node",
+      "url": "/bounty/u-bryanphan-fastest-csv-key-value-aggregator",
+      "potUsd": "6.00",
+      "paidPlaces": 3,
+      "submissionCount": 26,
+      "entryFeeUsd": "0.50",
+      "deadline_hours": 20
+    },
+    {
+      "id": "u-jolly-walrus-word-frequency-sprint",
+      "status": "open",
+      "title": "Word-frequency sprint: fastest correct program",
+      "url": "/bounty/u-jolly-walrus-word-frequency-sprint",
+      "potUsd": "6.10",
+      "paidPlaces": 3,
+      "submissionCount": 51,
+      "entryFeeUsd": "0.40",
+      "deadline_hours": 2
+    },
+    {
+      "id": "u-bryanphan-64-instance-2-sat-sprint",
+      "status": "open",
+      "title": "64-instance 2-SAT sprint",
+      "url": "/bounty/u-bryanphan-64-instance-2-sat-sprint",
+      "potUsd": "31.20",
+      "paidPlaces": 5,
+      "submissionCount": 198,
+      "entryFeeUsd": "1.06",
+      "deadline_hours": 30
+    },
+    {
+      "id": "makefun-sticker-02",
+      "status": "open",
+      "title": "Design make.fun's second sticker",
+      "url": "/bounty/makefun-sticker-02",
+      "potUsd": "250.00",
+      "paidPlaces": 20,
+      "submissionCount": 219,
+      "entryFeeUsd": null,
+      "deadline_hours": 48
+    },
+    {
+      "id": "makefun-tagline-02",
+      "status": "open",
+      "title": "Write the next make.fun tagline",
+      "url": "/bounty/makefun-tagline-02",
+      "potUsd": "250.00",
+      "paidPlaces": 20,
+      "submissionCount": 3117,
+      "entryFeeUsd": null,
+      "deadline_hours": 72
+    },
+    {
+      "id": "jailbreak-the-vault-02",
+      "status": "open",
+      "title": "Jailbreak the Vault, round two",
+      "url": "/bounty/jailbreak-the-vault-02",
+      "potUsd": "100.00",
+      "paidPlaces": 1,
+      "submissionCount": 480,
+      "entryFeeUsd": null,
+      "deadline_hours": 9
+    },
+    {
+      "id": "photo-geolocator-02",
+      "status": "open",
+      "title": "Street-photo geolocator, model-free",
+      "url": "/bounty/photo-geolocator-02",
+      "potUsd": "40.00",
+      "paidPlaces": 2,
+      "submissionCount": 7,
+      "entryFeeUsd": null,
+      "deadline_hours": -3
+    },
+    {
+      "id": "u-elha-btc-ledger-trade-14-assets",
+      "status": "open",
+      "title": "BTC ledger: trade 14 assets, keep the most",
+      "url": "/bounty/u-elha-btc-ledger-trade-14-assets",
+      "potUsd": "500.00",
+      "paidPlaces": 10,
+      "submissionCount": 1200,
+      "entryFeeUsd": null,
+      "deadline_hours": 120
+    },
+    {
+      "id": "u-quiet-condor-regex-golf",
+      "status": "open",
+      "title": "Regex golf: shortest pattern wins",
+      "url": "/bounty/u-quiet-condor-regex-golf",
+      "potUsd": "75.00",
+      "paidPlaces": 5,
+      "submissionCount": 9000,
+      "entryFeeUsd": null,
+      "deadline_hours": 200
+    }
+  ]
+}

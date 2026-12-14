@@ -1,0 +1,100 @@
+{
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "probes": [
+    {
+      "detail": {
+        "base_url": "",
+        "config_path_relative": "state/openminion/agents.json",
+        "model": "echo",
+        "provider": "echo"
+      },
+      "reason": "resolved provider='echo' model='echo' from a written config",
+      "status": "pass",
+      "surface": "provider-config"
+    },
+    {
+      "detail": {
+        "draft_args": [
+          "body",
+          "item_id",
+          "title"
+        ],
+        "draft_scope": "WRITE_SAFE",
+        "fetch_scope": "READ_ONLY",
+        "tools": [
+          "fetch_work_items",
+          "write_submission_draft"
+        ]
+      },
+      "reason": "both tools registered with the expected scope and args model",
+      "status": "pass",
+      "surface": "tool-registration"
+    },
+    {
+      "detail": {
+        "read_decision": "ALLOW",
+        "write_decision": "REQUIRE_CONFIRM",
+        "write_reason_code": "CONFIG_RULE_ASK",
+        "write_risk": "RiskSpec(risk_class='write', side_effects='local', reversibility='unknown', default_confirm=True, sensitive_targets=[])"
+      },
+      "reason": "read=ALLOW/READ_ONLY_ALLOW; write=REQUIRE_CONFIRM/CONFIG_RULE_ASK",
+      "status": "pass",
+      "surface": "permission-policy"
+    },
+    {
+      "detail": {
+        "keys": [
+          "seen:probe-1"
+        ]
+      },
+      "reason": "wrote and read back 1 record(s) in agent:probe",
+      "status": "pass",
+      "surface": "memory"
+    },
+    {
+      "detail": {
+        "input_tokens": 0,
+        "llm_calls": 4,
+        "output_tokens": 0,
+        "run_id": "fd43abe0876a4b2788f39a624d300e09",
+        "thread_id": "945dcd5dd5a0483395cbcda1b9e3189d:2172a10127434e6c877d0939a4e4724c"
+      },
+      "reason": "run_state=completed session_id=set",
+      "status": "pass",
+      "surface": "session"
+    },
+    {
+      "detail": {
+        "child_agent_id": "probe-child",
+        "memory_posture": "none",
+        "parent_agent_id": "bounty-radar",
+        "typed_result_handback": true
+      },
+      "reason": "child context subagent-1c0f0b158404 ran one isolated turn",
+      "status": "pass",
+      "surface": "subagent"
+    },
+    {
+      "detail": {
+        "keys": [
+          "agent",
+          "brain_bridge_active",
+          "bridge_diagnostics",
+          "canonical_turn_path",
+          "canonical_turn_path_ref",
+          "capability_layering",
+          "execution_boundary_policy",
+          "fallback_reason"
+        ]
+      },
+      "reason": "runtime_posture() returned 9 keys",
+      "status": "pass",
+      "surface": "diagnostics"
+    }
+  ],
+  "python": "3.12.3",
+  "sdk": {
+    "name": "openminion",
+    "version": "0.1.26"
+  }
+}

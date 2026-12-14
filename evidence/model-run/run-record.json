@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    "20261214T091917Z/brief.md",
+    "20261214T091917Z/run-record.json"
+  ],
+  "building_blocks": {
+    "artifact": {
+      "detail": "wrote 20261214T091917Z/brief.md and 20261214T091917Z/run-record.json",
+      "status": "pass"
+    },
+    "diagnostics": {
+      "detail": "runtime_posture keys=['agent', 'brain_bridge_active', 'bridge_diagnostics', 'canonical_turn_path', 'canonical_turn_path_ref', 'capability_layering']",
+      "status": "pass"
+    },
+    "memory": {
+      "detail": "10 seen id(s) read before, 99 new; 100 id(s) upserted after",
+      "status": "pass"
+    },
+    "permission-policy": {
+      "detail": "fetch_work_items=ALLOW, write_submission_draft=REQUIRE_CONFIRM (CONFIG_RULE_ASK); draft handler not invoked",
+      "status": "pass"
+    },
+    "provider-config": {
+      "detail": "provider=openai model=opencode-go/deepseek-v4.1-flash config=/mnt/d/makefun/work/cortensor/repo/.bounty-radar/openminion/agents.json",
+      "status": "pass"
+    },
+    "session": {
+      "detail": "session=f774fe2940ab4c218faf839431d8a810 run_state=completed tokens_in=6801 tokens_out=439",
+      "status": "pass"
+    },
+    "subagent": {
+      "detail": "child=brief-writer context_id=subagent-d168bd2ef4b0 tokens_in=7112 tokens_out=1645",
+      "status": "pass"
+    },
+    "tool-registration": {
+      "detail": "build_registrar registered fetch_work_items (READ_ONLY) and write_submission_draft (WRITE_SAFE); both are in runtime.tools",
+      "status": "pass"
+    }
+  },
+  "counts": {
+    "fetched": 100,
+    "new": 99,
+    "ranked": 6,
+    "seen_before": 10
+  },
+  "generated_at": "2026-12-14T09:17:17Z",
+  "offline": false,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "project": "bounty-radar",
+  "provider": {
+    "base_url": "http://127.0.0.1:8765/v1",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "name": "local"
+  },
+  "python": "3.12.3",
+  "rough_edges": [
+    "data source note: the default make.fun listing is resolved work; status=open is required for open bounties",
+    "data source note: no ~/.makefun/credentials; request was unauthenticated",
+    "model replies arrive prefixed with the agent name; the brief strips it",
+    "Agent tool registration is run-scoped (openminion/api/agent.py), so the tools are also registered with build_registrar to stay in the registry"
+  ],
+  "sdk": {
+    "name": "openminion",
+    "version": "0.1.26"
+  },
+  "source": {
+    "detail": "https://make.fun/api/competitions?limit=100&status=open",
+    "error": null,
+    "kind": "network",
+    "notes": [
+      "the default make.fun listing is resolved work; status=open is required for open bounties",
+      "no ~/.makefun/credentials; request was unauthenticated"
+    ],
+    "raw_count": 100
+  },
+  "token_usage": {
+    "parent": {
+      "cache_read_tokens": 0,
+      "duration_ms": 22064,
+      "input_tokens": 6801,
+      "llm_calls": 3,
+      "output_tokens": 439,
+      "tool_calls": 0,
+      "tool_errors": 0
+    },
+    "subagent": {
+      "cache_read_tokens": 0,
+      "duration_ms": 37295,
+      "input_tokens": 7112,
+      "llm_calls": 3,
+      "output_tokens": 1645,
+      "tool_calls": 0,
+      "tool_errors": 0
+    },
+    "total": {
+      "input_tokens": 13913,
+      "output_tokens": 2084
+    }
+  }
+}

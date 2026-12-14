@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    "20261214T092413Z/brief.md",
+    "20261214T092413Z/run-record.json"
+  ],
+  "building_blocks": {
+    "artifact": {
+      "detail": "wrote 20261214T092413Z/brief.md and 20261214T092413Z/run-record.json",
+      "status": "pass"
+    },
+    "diagnostics": {
+      "detail": "runtime_posture keys=['agent', 'brain_bridge_active', 'bridge_diagnostics', 'canonical_turn_path', 'canonical_turn_path_ref', 'capability_layering']",
+      "status": "pass"
+    },
+    "memory": {
+      "detail": "0 seen id(s) read before, 10 new; 10 id(s) upserted after",
+      "status": "pass"
+    },
+    "permission-policy": {
+      "detail": "fetch_work_items=ALLOW, write_submission_draft=REQUIRE_CONFIRM (CONFIG_RULE_ASK); draft handler not invoked",
+      "status": "pass"
+    },
+    "provider-config": {
+      "detail": "provider=echo model=echo config=/mnt/d/makefun/work/cortensor/repo/.bounty-radar/openminion/agents.json",
+      "status": "pass"
+    },
+    "session": {
+      "detail": "session=b37411757ec94f388d61dd0b1bc2a63d run_state=completed tokens_in=0 tokens_out=0",
+      "status": "pass"
+    },
+    "subagent": {
+      "detail": "subagent constructed and run (context_id=subagent-3c4ec0ce584d); echo provider reply is deterministic text, so it is not used in the brief",
+      "status": "pass"
+    },
+    "tool-registration": {
+      "detail": "build_registrar registered fetch_work_items (READ_ONLY) and write_submission_draft (WRITE_SAFE); both are in runtime.tools",
+      "status": "pass"
+    }
+  },
+  "counts": {
+    "fetched": 10,
+    "new": 10,
+    "ranked": 8,
+    "seen_before": 0
+  },
+  "generated_at": "2026-12-14T09:22:55Z",
+  "offline": true,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "project": "bounty-radar",
+  "provider": {
+    "base_url": "",
+    "model": "echo",
+    "name": "echo"
+  },
+  "python": "3.12.3",
+  "rough_edges": [
+    "Agent tool registration is run-scoped (openminion/api/agent.py), so the tools are also registered with build_registrar to stay in the registry"
+  ],
+  "sdk": {
+    "name": "openminion",
+    "version": "0.1.26"
+  },
+  "source": {
+    "detail": "/mnt/d/makefun/work/cortensor/repo/tests/data/open_work.json",
+    "error": null,
+    "kind": "bundled-sample",
+    "notes": [],
+    "raw_count": 10
+  },
+  "token_usage": {}
+}
